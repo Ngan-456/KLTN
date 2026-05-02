@@ -1,0 +1,8 @@
+[
+  {
+    "error_type": "assertion_error",
+    "confidence": 0.3488134722104609,
+    "source": "heuristic",
+    "suggestion": "⚠️ Kết quả không khớp mong đợi → cần kiểm tra lại dữ liệu hoặc logic test"
+  }
+]

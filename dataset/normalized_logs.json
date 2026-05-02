@@ -1,0 +1,911 @@
+[
+  {
+    "id": 1776986966816,
+    "clean_text": "error: expect(locator).tohavetext(expected) failed locator: locator('.cart-badge') expected: \"1\" timeout: 1ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:26.816Z"
+  },
+  {
+    "id": 1776986967110,
+    "clean_text": "error: locator.click: error: strict mode violation: locator('.card').filter({ hastext: 'hết hàng' }).locator('[data-testid^=\\'add-to-cart\\']') resolved to 2 elements: 1) <button disabled class=\"btn mb-2 w-100\" data-testid=\"add-to-cart-69ac2d003ea156b6558021bd\">🛒 thêm vào giỏ</button> aka getbytestid('add-to-cart-69ac2d003ea156b6558021bd') 2) <button disabled class=\"btn mb-2 w-100\" data-testid=\"add-to-cart-69ac2e853ea156b65580223c\">🛒 thêm vào giỏ</button> aka getbytestid('add-to-cart-69ac2e853ea156b65580223c')",
+    "error_type": "selector_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:27.110Z"
+  },
+  {
+    "id": 1776986972347,
+    "clean_text": "error: expect(page).tohaveurl(expected) failed expected: \"http://localhost:5001/cart\" received: \"http://localhost:5001/\" timeout: 5000ms",
+    "error_type": "navigation_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:32.347Z"
+  },
+  {
+    "id": 1776986975957,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('.cart-item') expected substring: \"pizza\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:35.957Z"
+  },
+  {
+    "id": 1776986994347,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:54.347Z"
+  },
+  {
+    "id": 1776986994363,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:54.363Z"
+  },
+  {
+    "id": 1776986994492,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:54.493Z"
+  },
+  {
+    "id": 1776986999458,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:59.458Z"
+  },
+  {
+    "id": 1776986999981,
+    "clean_text": "error: locator.click: error: strict mode violation: locator('.card').filter({ hastext: 'hết hàng' }).locator('[data-testid^=\\'add-to-cart\\']') resolved to 2 elements: 1) <button disabled class=\"btn mb-2 w-100\" data-testid=\"add-to-cart-69ac2d003ea156b6558021bd\">🛒 thêm vào giỏ</button> aka getbytestid('add-to-cart-69ac2d003ea156b6558021bd') 2) <button disabled class=\"btn mb-2 w-100\" data-testid=\"add-to-cart-69ac2e853ea156b65580223c\">🛒 thêm vào giỏ</button> aka getbytestid('add-to-cart-69ac2e853ea156b65580223c')",
+    "error_type": "selector_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:29:59.981Z"
+  },
+  {
+    "id": 1776987003906,
+    "clean_text": "error: page.evaluate: syntaxerror: failed to execute 'queryselector' on 'document': 'button:has-text('thanh toán')' is not a valid selector. at eval (eval at evaluate (:302:30), <anonymous>:2:26) at utilityscript.evaluate (<anonymous>:304:16) at utilityscript.<anonymous> (<anonymous>:1:44)",
+    "error_type": "state_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:03.906Z"
+  },
+  {
+    "id": 1776987005207,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:05.207Z"
+  },
+  {
+    "id": 1776987008327,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:08.327Z"
+  },
+  {
+    "id": 1776987027935,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:27.935Z"
+  },
+  {
+    "id": 1776987028066,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:28.066Z"
+  },
+  {
+    "id": 1776987032134,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:32.134Z"
+  },
+  {
+    "id": 1776987036177,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:36.177Z"
+  },
+  {
+    "id": 1776987037426,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:37.426Z"
+  },
+  {
+    "id": 1776987038280,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('.card h5').first() expected substring: \"bánh kem\" received string: \"bánh matcha\" timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:38.280Z"
+  },
+  {
+    "id": 1776987038289,
+    "clean_text": "error: expect(locator).tobehidden() failed locator: getbytext('không tìm thấy sản phẩm') expected: hidden received: visible timeout: 5000ms",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:38.289Z"
+  },
+  {
+    "id": 1776987040390,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:40.390Z"
+  },
+  {
+    "id": 1776987041578,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('.card') expected: visible error: strict mode violation: locator('.card') resolved to 12 elements: 1) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh tiramisu210.000₫còn 2 sả' }).nth(5) 2) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh kem chocolate180.000₫còn' }).nth(5) 3) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh matcha200.000₫còn 1 sản' }).nth(5) 4) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh kem dâu190.000₫hết hàng-' }).nth(5) 5) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh red velvet220.000₫hết hà' }).nth(5) 6) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh mì bơ tỏi32.000₫còn 15 s' }).nth(5) 7) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh mì phô mai30.000₫còn 15' }).nth(5) 8) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh mì xúc xích38.000₫còn 15' }).nth(5) 9) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh croissant chocolate40.' }).nth(5) 10) <div class=\"card h-100 shadow-sm d-flex flex-column\">…</div> aka locator('div').filter({ hastext: 'bánh croissant bơ35.000₫còn 3' }).nth(5) ...",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:41.578Z"
+  },
+  {
+    "id": 1776987046802,
+    "clean_text": "error: expect(locator).tobeenabled() failed locator: locator('button[name=\\'nextpage\\']') expected: enabled timeout: 5000ms error: element(s) not found",
+    "error_type": "state_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:46.802Z"
+  },
+  {
+    "id": 1776987047509,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('.search-result') expected substring: \"<script>\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:47.510Z"
+  },
+  {
+    "id": 1776987055919,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('select[name=\\'sort\\']') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:30:55.919Z"
+  },
+  {
+    "id": 1776987065047,
+    "clean_text": "error: expect(locator).tohavetext(expected) failed locator: locator('.card h5').first() expected: \" donut \" received: \"donut đường\" timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:05.047Z"
+  },
+  {
+    "id": 1776987066171,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:06.171Z"
+  },
+  {
+    "id": 1776987069017,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:09.017Z"
+  },
+  {
+    "id": 1776987069425,
+    "clean_text": "timeouterror: locator.click: timeout_ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:09.425Z"
+  },
+  {
+    "id": 1776987072358,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:12.358Z"
+  },
+  {
+    "id": 1776987073704,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:13.704Z"
+  },
+  {
+    "id": 1776987075809,
+    "clean_text": "timeouterror: page.waitforselector: timeout_ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:15.809Z"
+  },
+  {
+    "id": 1776987078007,
+    "clean_text": "error: expect(page).tohaveurl(expected) failed expected: \"http://localhost:5001/admin\" received: \"http://localhost:5001/\" timeout: 5000ms",
+    "error_type": "navigation_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:18.007Z"
+  },
+  {
+    "id": 1776987079432,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:19.432Z"
+  },
+  {
+    "id": 1776987081306,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('text=email sai rồi') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:21.306Z"
+  },
+  {
+    "id": 1776987089390,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('button[type=\\'submit\\']') expected: visible received: hidden timeout: 5000ms",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:29.390Z"
+  },
+  {
+    "id": 1776987093387,
+    "clean_text": "error: expect(received).tobe(expected) // object.is equality expected: false received: true",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:33.387Z"
+  },
+  {
+    "id": 1776987098893,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:38.893Z"
+  },
+  {
+    "id": 1776987106073,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:46.073Z"
+  },
+  {
+    "id": 1776987107417,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:47.417Z"
+  },
+  {
+    "id": 1776987107734,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('button[type=\\'submit\\']') expected: visible received: hidden timeout: 5000ms",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:47.735Z"
+  },
+  {
+    "id": 1776987109481,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:49.481Z"
+  },
+  {
+    "id": 1776987111369,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:51.370Z"
+  },
+  {
+    "id": 1776987115651,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('.error-message') expected substring: \"email không hợp lệ\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:55.651Z"
+  },
+  {
+    "id": 1776987118156,
+    "clean_text": "error: expect(locator).tohavecount(expected) failed locator: locator('input') expected: 10 received: 2 timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:58.157Z"
+  },
+  {
+    "id": 1776987118170,
+    "clean_text": "error: expect(locator).tohaveattribute(expected) failed locator: locator('input[name=\\'email\\']') expected: \"nhập tên đăng nhập\" received: \"\" timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:31:58.170Z"
+  },
+  {
+    "id": 1776987120288,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('h1') expected substring: \"register page\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:00.289Z"
+  },
+  {
+    "id": 1776987121619,
+    "clean_text": "timeouterror: page.waitforurl: timeout_ms exceeded. =========================== logs =========================== waiting for navigation to \"**/dashboard\" until \"load\" ============================================================",
+    "error_type": "navigation_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:01.619Z"
+  },
+  {
+    "id": 1776987125752,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:05.752Z"
+  },
+  {
+    "id": 1776987126696,
+    "clean_text": "error: expect(locator).tobedisabled() failed locator: locator('button[type=\\'submit\\']') expected: disabled received: enabled timeout: 5000ms",
+    "error_type": "state_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:06.696Z"
+  },
+  {
+    "id": 1776987128787,
+    "clean_text": "error: expect(page).tohaveurl(expected) failed expected pattern: /user-order/ received string: \"http://localhost:5001/\" timeout: 5000ms",
+    "error_type": "navigation_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:08.787Z"
+  },
+  {
+    "id": 1776987140355,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:20.355Z"
+  },
+  {
+    "id": 1776987146662,
+    "clean_text": "error: expect(received).tobe(expected) // object.is equality expected: \"order\" received: \"cart\"",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:26.662Z"
+  },
+  {
+    "id": 1776987150582,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:30.582Z"
+  },
+  {
+    "id": 1776987153740,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:33.740Z"
+  },
+  {
+    "id": 1776987157736,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:37.737Z"
+  },
+  {
+    "id": 1776987158788,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:38.788Z"
+  },
+  {
+    "id": 1776987159403,
+    "clean_text": "error: expect(locator).tohavevalue(expected) failed locator: locator('select[name=\\'paymentmethod\\']') expected: \"bitcoin\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:39.403Z"
+  },
+  {
+    "id": 1776987160794,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:40.794Z"
+  },
+  {
+    "id": 1776987179068,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:32:59.068Z"
+  },
+  {
+    "id": 1776987185343,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:05.343Z"
+  },
+  {
+    "id": 1776987190548,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:10.548Z"
+  },
+  {
+    "id": 1776987191629,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:11.629Z"
+  },
+  {
+    "id": 1776987191661,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:11.661Z"
+  },
+  {
+    "id": 1776987193634,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:13.634Z"
+  },
+  {
+    "id": 1776987212163,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:32.164Z"
+  },
+  {
+    "id": 1776987217974,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:37.974Z"
+  },
+  {
+    "id": 1776987224615,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:44.615Z"
+  },
+  {
+    "id": 1776987225744,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:45.744Z"
+  },
+  {
+    "id": 1776987226121,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "assertion_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:46.122Z"
+  },
+  {
+    "id": 1776987226437,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:46.437Z"
+  },
+  {
+    "id": 1776987236362,
+    "clean_text": "error: expect(locator).tohaveattribute(expected) failed locator: locator('input[name=\\'username\\']') expected: \"nhập số điện thoại\" received: \"\" timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:33:56.363Z"
+  },
+  {
+    "id": 1776987245950,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:05.950Z"
+  },
+  {
+    "id": 1776987246333,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('input[name=\\'password\\']') expected: visible received: hidden timeout: 5000ms",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:06.333Z"
+  },
+  {
+    "id": 1776987251295,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:11.295Z"
+  },
+  {
+    "id": 1776987256532,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: getbytext('bạn phải chấp nhận điều khoản') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:16.532Z"
+  },
+  {
+    "id": 1776987257906,
+    "clean_text": "error: expect(locator).tohavevalue(expected) failed locator: locator('select[name=\\'country\\']') expected: \"us\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:17.906Z"
+  },
+  {
+    "id": 1776987258611,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:18.611Z"
+  },
+  {
+    "id": 1776987259750,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:19.750Z"
+  },
+  {
+    "id": 1776987259751,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-23T23:34:19.751Z"
+  },
+  {
+    "id": 1776990854009,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: getbytext('tên người dùng là bắt buộc!!') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:34:14.009Z"
+  },
+  {
+    "id": 1776991143402,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: getbytext('tên người dùng là bắt buộc!!') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:39:03.402Z"
+  },
+  {
+    "id": 1776991563143,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: getbytext('tên người dùng là bắt buộc!!') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:46:03.143Z"
+  },
+  {
+    "id": 1776991938733,
+    "clean_text": "timeouterror: page.waitforselector: timeout_ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:18.733Z"
+  },
+  {
+    "id": 1776991940913,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('text=email sai rồi') expected: visible timeout: 5000ms error: element(s) not found",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:20.913Z"
+  },
+  {
+    "id": 1776991940914,
+    "clean_text": "error: expect(page).tohaveurl(expected) failed expected: \"http://localhost:5001/admin\" received: \"http://localhost:5001/\" timeout: 5000ms",
+    "error_type": "navigation_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:20.915Z"
+  },
+  {
+    "id": 1776991949045,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('button[type=\\'submit\\']') expected: visible received: hidden timeout: 5000ms",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:29.045Z"
+  },
+  {
+    "id": 1776991951859,
+    "clean_text": "error: expect(received).tobe(expected) // object.is equality expected: false received: true",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:31.859Z"
+  },
+  {
+    "id": 1776991964139,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:44.139Z"
+  },
+  {
+    "id": 1776991964374,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:44.374Z"
+  },
+  {
+    "id": 1776991964461,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "selector_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:44.461Z"
+  },
+  {
+    "id": 1776991970457,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:50.457Z"
+  },
+  {
+    "id": 1776991972678,
+    "clean_text": "error: expect(locator).tobevisible() failed locator: locator('button[type=\\'submit\\']') expected: visible received: hidden timeout: 5000ms",
+    "error_type": "visibility_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:52.678Z"
+  },
+  {
+    "id": 1776991972776,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('.error-message') expected substring: \"email không hợp lệ\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:52.777Z"
+  },
+  {
+    "id": 1776991972850,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "state_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:52.850Z"
+  },
+  {
+    "id": 1776991977572,
+    "clean_text": "timeouterror: page.waitforurl: timeout_ms exceeded. =========================== logs =========================== waiting for navigation to \"**/dashboard\" until \"load\" ============================================================",
+    "error_type": "navigation_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:57.572Z"
+  },
+  {
+    "id": 1776991978297,
+    "clean_text": "error: expect(locator).tohaveattribute(expected) failed locator: locator('input[name=\\'email\\']') expected: \"nhập tên đăng nhập\" received: \"\" timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:52:58.297Z"
+  },
+  {
+    "id": 1776991980233,
+    "clean_text": "error: expect(locator).tohavecount(expected) failed locator: locator('input') expected: 10 received: 2 timeout: 5000ms",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:53:00.233Z"
+  },
+  {
+    "id": 1776991980345,
+    "clean_text": "error: expect(locator).tocontaintext(expected) failed locator: locator('h1') expected substring: \"register page\" timeout: 5000ms error: element(s) not found",
+    "error_type": "assertion_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:53:00.345Z"
+  },
+  {
+    "id": 1776991983588,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:53:03.588Z"
+  },
+  {
+    "id": 1776991985219,
+    "clean_text": "error: expect(locator).tobedisabled() failed locator: locator('button[type=\\'submit\\']') expected: disabled received: enabled timeout: 5000ms",
+    "error_type": "state_error",
+    "symptom": "fail",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:53:05.219Z"
+  },
+  {
+    "id": 1776991997786,
+    "clean_text": "test timeout of 30000ms exceeded.",
+    "error_type": "timeout_error",
+    "symptom": "timeout",
+    "url": "http://localhost:5001/auth",
+    "status": "error",
+    "timestamp": "2026-04-24T00:53:17.786Z"
+  }
+]
